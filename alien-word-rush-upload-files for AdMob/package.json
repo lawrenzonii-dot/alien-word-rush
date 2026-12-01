@@ -1,0 +1,19 @@
+{
+  "name": "alien-word-rush",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Alien Word Rush Android app (Capacitor + AdMob)",
+  "dependencies": {
+    "@capacitor/android": "^6.1.0",
+    "@capacitor/core": "^6.1.0",
+    "@capacitor-community/admob": "^6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.0"
+  },
+  "scripts": {
+    "setup": "cap add android && node setup.js && cap sync android",
+    "update": "node setup.js && cap sync android",
+    "open": "cap open android"
+  }
+}

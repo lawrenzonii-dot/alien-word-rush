@@ -1,0 +1,6 @@
+{
+  "_note": "Real AdMob IDs. 'testing' true = Google test ads only (safe). Set testing to false only when you publish to Google Play.",
+  "testing": true,
+  "appId": "ca-app-pub-8629339908144427~2376249762",
+  "bannerAdUnitId": "ca-app-pub-8629339908144427/6039715497"
+}
